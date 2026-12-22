@@ -1,6 +1,6 @@
 {
   "desktop": {
-    "title": "UNBOXING AiM CHART — 송창기 뮤직비디오 1~7호 · 132곡 언박싱",
+    "title": "UNBOXING AiM CHART — 송창기 뮤직비디오 1~10호 · 132곡 언박싱",
     "h1": 1,
     "sw": 1440,
     "iw": 1440,
@@ -19,7 +19,7 @@
     "clippedSamples": [],
     "dupIds": [],
     "missingAnchors": [],
-    "links": 38,
+    "links": 46,
     "imgsNoAlt": 0,
     "pill": "D-9",
     "consoleErrors": [],
@@ -31,23 +31,23 @@
     "faqOpen": true
   },
   "mobile": {
-    "title": "UNBOXING AiM CHART — 송창기 뮤직비디오 1~7호 · 132곡 언박싱",
+    "title": "UNBOXING AiM CHART — 송창기 뮤직비디오 1~10호 · 132곡 언박싱",
     "h1": 1,
     "sw": 390,
     "iw": 390,
-    "overflowRight": 17,
+    "overflowRight": 20,
     "overflowSamples": [
       "marq",
       "marq-item",
-      "marq-dot",
       "SPAN",
+      "marq-dot",
       "fragile"
     ],
     "clipped": 0,
     "clippedSamples": [],
     "dupIds": [],
     "missingAnchors": [],
-    "links": 38,
+    "links": 46,
     "imgsNoAlt": 0,
     "pill": "D-9",
     "consoleErrors": [],
