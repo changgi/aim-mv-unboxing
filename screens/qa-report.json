@@ -35,12 +35,12 @@
     "h1": 1,
     "sw": 390,
     "iw": 390,
-    "overflowRight": 21,
+    "overflowRight": 17,
     "overflowSamples": [
       "marq",
       "marq-item",
-      "SPAN",
       "marq-dot",
+      "SPAN",
       "fragile"
     ],
     "clipped": 0,
