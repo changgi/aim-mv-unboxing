@@ -79,7 +79,7 @@ window.UNBOXING_SITE = {
   "kicker": "송창기 · AiM Chart 뮤직비디오 시리즈 2026",
   "titleTop": "UNBOXING",
   "titleAccent": "AiM CHART",
-  "tagline": "100곡의 신곡과 시그니처 뮤직비디오 1~7호를\n한 상자씩 열어 보여 드립니다.",
+  "tagline": "100곡과 뮤직비디오 1~7호를\n한 상자씩 열어 보여 드립니다.",
   "ticket": {
    "label1": "시리즈",
    "value1": "MV 1–7호",
