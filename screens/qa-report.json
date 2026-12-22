@@ -57,7 +57,7 @@
     "boxReplayRunClass": true,
     "flipOn": true,
     "trackTab": true,
-    "accordionOpen": false,
+    "accordionOpen": true,
     "faqOpen": true,
     "mobileMenu": true
   }
