@@ -4,13 +4,14 @@ window.UNBOXING_SITE = {
  "lang": "ko",
  "siteName": "UNBOXING AIM CHART",
  "seo": {
-  "title": "UNBOXING AiM CHART — 송창기 뮤직비디오 1~7호 · 132곡 언박싱",
-  "description": "AiM 차트 132곡(100곡 + 가요 20곡 + 캐럴 12곡)과 시그니처 뮤직비디오 1~7호를 한 상자씩. 유튜브 풀 MV·Shorts 티저·4채널 SNS·제작 방식.",
-  "keywords": "송창기, AiM 차트, aimchart, 뮤직비디오, 안녕을 연습해, 너의 계절이 지나가도, 심장이 먼저 뛰어, 새벽 세 시 드라이브, 내 발자국이 지도다, 박수는 내가 칠게, 자정이 지나면, 라파의 채널",
-  "ogTitle": "UNBOXING AiM CHART — 뮤직비디오 1~7호 · 132곡",
-  "ogDescription": "100곡과 시그니처 뮤직비디오 1~7호를 한 상자씩 열어 보여 드립니다.",
-  "ogFoot": "UNBOXING AiM CHART · SIGNATURE MV 1–7 · 132 SONGS",
-  "baseUrl": ""
+  "title": "UNBOXING AiM CHART — 송창기 뮤직비디오 1~10호 · 132곡 언박싱",
+  "description": "AiM 차트 132곡(100곡 + 가요 20곡 + 캐럴 12곡)과 시그니처 뮤직비디오 1~10호를 한 상자씩. 유튜브 풀 MV·Shorts 티저·SNS 게시·제작 방식.",
+  "keywords": "송창기, AiM 차트, aimchart, 뮤직비디오, 안녕을 연습해, 너의 계절이 지나가도, 심장이 먼저 뛰어, 새벽 세 시 드라이브, 내 발자국이 지도다, 박수는 내가 칠게, 자정이 지나면, 너의 목소리로 잠들어, 스무 살 버스 정류장, 비 오는 골목에서, 라파의 채널",
+  "ogTitle": "UNBOXING AiM CHART — 뮤직비디오 1~10호 · 132곡",
+  "ogDescription": "100곡과 시그니처 뮤직비디오 1~10호를 한 상자씩 열어 보여 드립니다.",
+  "ogFoot": "UNBOXING AiM CHART · SIGNATURE MV 1–10 · 132 SONGS",
+  "baseUrl": "https://mv.archives.ai.kr/",
+  "canonical": "https://mv.archives.ai.kr/"
  },
  "theme": {
   "paper": "#EAE6DF",
@@ -42,11 +43,11 @@ window.UNBOXING_SITE = {
   ],
   "topCta": {
    "label": "AiM 차트 보기",
-   "href": "https://www.aimchart.co.kr/"
+   "href": "https://www.aimchart.co.kr"
   },
   "bandCta": {
    "label": "AiM 차트 열기",
-   "href": "https://www.aimchart.co.kr/"
+   "href": "https://www.aimchart.co.kr"
   }
  },
  "nav": [
@@ -73,17 +74,17 @@ window.UNBOXING_SITE = {
  ],
  "navCta": {
   "label": "AiM 차트 열기",
-  "href": "https://www.aimchart.co.kr/"
+  "href": "https://www.aimchart.co.kr"
  },
  "hero": {
   "kicker": "송창기 · AiM Chart 뮤직비디오 시리즈 2026",
   "titleTop": "UNBOXING",
   "titleAccent": "AiM CHART",
-  "tagline": "100곡과 뮤직비디오 1~7호를\n한 상자씩 열어 보여 드립니다.",
+  "tagline": "100곡과 뮤직비디오 1~10호를\n한 상자씩 열어 보여 드립니다.",
   "ticket": {
    "label1": "시리즈",
-   "value1": "MV 1–7호",
-   "sub1": "유튜브 풀 MV · Shorts 티저 · 4채널 SNS",
+   "value1": "MV 1–10호",
+   "sub1": "유튜브 풀 MV · Shorts 티저 · SNS 게시",
    "label2": "음원",
    "value2": "AiM 차트 132곡",
    "sub2": "100곡 + 가요 20곡 + 크리스마스 캐럴 12곡"
@@ -95,7 +96,7 @@ window.UNBOXING_SITE = {
    },
    {
     "label": "AiM 차트 열기",
-    "href": "https://www.aimchart.co.kr/"
+    "href": "https://www.aimchart.co.kr"
    }
   ],
   "replayLabel": "상자 다시 열기",
@@ -105,7 +106,7 @@ window.UNBOXING_SITE = {
     "AiM",
     "CHART"
    ],
-   "subline": "MV 1–7",
+   "subline": "MV 1–10",
    "left": "MUSIC",
    "right": "VIDEO",
    "back": "SHORTS",
@@ -165,7 +166,7 @@ window.UNBOXING_SITE = {
   },
   "marquee": [
    "UNBOXING AiM CHART",
-   "SIGNATURE MV 1–7",
+   "SIGNATURE MV 1–10",
    "100 SONGS ON AiM CHART",
    "NEW MV INSIDE"
   ]
@@ -177,15 +178,15 @@ window.UNBOXING_SITE = {
    "MAX 20KG"
   ],
   "headingLines": [
-   "100곡과 MV 7호,",
+   "100곡과 MV 10호,",
    "상자를 열어 봅니다"
   ],
-  "lead": "2026년 12월, AiM 차트에 132곡을 올리고 시그니처 뮤직비디오 1~7호를 공개했습니다. 음원·커버·자막·뮤직비디오를 한 상자씩 열어 보여 드립니다.",
+  "lead": "2026년 12월, AiM 차트에 132곡을 올리고 시그니처 뮤직비디오 1~10호를 공개했습니다. 음원·커버·자막·뮤직비디오를 한 상자씩 열어 보여 드립니다.",
   "cardTitle": "이 상자에는 무엇이 들었나",
   "cardParagraphs": [
    "음원 132곡 — 100곡(001~100) + 가요 20곡 + 크리스마스 캐럴 12곡. 1곡=1싱글 전용 커버(1400×1400), 44.1kHz 마스터링, 크레딧 작사·작곡·제작 송창기.",
-   "시그니처 뮤직비디오 1~7호 — Higgsfield Muse Video 2.0 30초 멀티샷과 Fish Audio 인트로 내레이션, faster-whisper 단어 타임스탬프 실측 자막으로 만들었습니다.",
-   "배달 — 유튜브 「라파의 채널」에 풀 MV와 Shorts 티저, Instagram·Facebook·Threads·LinkedIn 4채널에 게시. 7호 《자정이 지나면》까지 공개됐습니다."
+   "시그니처 뮤직비디오 1~10호 — Higgsfield Muse Video 2.0 30초 멀티샷(8호부터 20초 클립 3편)과 Fish Audio 인트로 내레이션(5호부터 gTTS), faster-whisper 단어 타임스탬프 실측 자막으로 만들었습니다.",
+   "배달 — 유튜브 「라파의 채널」에 풀 MV 1~10호와 Shorts 티저(10호 Shorts는 업로드 한도로 대기), Instagram·Facebook·Threads에 게시(1~7호는 LinkedIn까지 4채널). 10호 《비 오는 골목에서》까지 공개됐습니다."
   ],
   "marquee": [
    "FRAGILE",
@@ -196,7 +197,7 @@ window.UNBOXING_SITE = {
  "tools": {
   "id": "modules",
   "kicker": "SIGNATURE MV LINEUP",
-  "heading": "뮤직비디오 1~7호",
+  "heading": "뮤직비디오 1~10호",
   "sub": "카드를 누르면 작품 정보·제작 방식·바로가기(풀 MV · Shorts · AiM 앨범)가 뒤집혀 보입니다.",
   "groups": [
    {
@@ -323,7 +324,7 @@ window.UNBOXING_SITE = {
    },
    {
     "tag": "SIGNATURE MV · 5–7호",
-    "desc": "12-21 저녁부터 12-23까지 이어진 5·6·7호 — 붐뱁 힙합 · 트랩 힙합 · 시티팝.",
+    "desc": "12-21 저녁부터 12-23까지 이어진 5·6·7호 — 붐뱁 힙합 · 트랩 힙합 · 네오소울 R&B.",
     "cards": [
      {
       "name": "5호 《내 발자국이 지도다》",
@@ -385,15 +386,15 @@ window.UNBOXING_SITE = {
      },
      {
       "name": "7호 《자정이 지나면》",
-      "category": "MV 07 · 시티팝",
+      "category": "MV 07 · 네오소울 R&B",
       "icon": "film",
-      "badge": "NEW",
-      "title": "《자정이 지나면》 — 밤을 건너는 시티팝 7호",
-      "desc": "풀 MV · Shorts · 시티팝 · 2026-12-23 공개",
+      "badge": "MV 07",
+      "title": "《자정이 지나면》 — 밤을 건너는 네오소울 R&B 7호",
+      "desc": "풀 MV · Shorts · 네오소울 R&B · 2026-12-23 공개",
       "backTitle": "7호 《자정이 지나면》 — Official MV",
-      "backBody": "시티팝 7호 시그니처 뮤직비디오. 하루의 소음이 잦아드는 시간, 밤을 건너는 시티팝 감성의 곡입니다. 2026-12-23 풀 MV와 Shorts 티저가 공개됐습니다.",
+      "backBody": "네오소울 R&B 7호 시그니처 뮤직비디오. 하루의 소음이 잦아드는 시간, 밤을 건너는 네오소울 R&B 감성의 곡입니다. 2026-12-23 풀 MV와 Shorts 티저가 공개됐습니다.",
       "facts": [
-       "시티팝",
+       "네오소울 R&B",
        "2026-12-23 공개",
        "Shorts 공개"
       ],
@@ -417,16 +418,105 @@ window.UNBOXING_SITE = {
       "category": "HOW · 제작 방식",
       "icon": "camera",
       "badge": "HOW IT'S MADE",
-      "title": "30초 멀티샷 × 3~4편을 이어 붙인 시그니처 MV",
+      "title": "20~30초 멀티샷을 이어 붙인 시그니처 MV",
       "desc": "Higgsfield Muse Video 2.0 · Fish Audio · faster-whisper 실측 자막 · FFmpeg 조립",
       "backTitle": "뮤직비디오 제작 파이프라인",
-      "backBody": "곡마다 Higgsfield Muse Video 2.0으로 30초 멀티샷을 만들고, Fish Audio(5호부터 gTTS) 오프닝 내레이션과 faster-whisper 단어 타임스탬프 기반 실측 자막(.srt)을 붙여 FFmpeg로 조립합니다. 2026-12-21 시작해 12-23까지 7호를 공개했습니다.",
+      "backBody": "곡마다 Higgsfield Muse Video 2.0으로 30초 멀티샷(8호부터는 20초 클립 3편)을 만들고, Fish Audio(5호부터 gTTS) 오프닝 내레이션과 faster-whisper 단어 타임스탬프 기반 실측 자막(.srt)을 붙여 FFmpeg로 조립합니다. 2026-12-21 시작해 12-23까지 1~10호를 공개했습니다.",
       "facts": [
        "Muse Video 2.0",
        "faster-whisper 실측 자막",
        "FFmpeg 조립"
       ],
       "links": []
+     }
+    ]
+   },
+   {
+    "tag": "SIGNATURE MV · 8–10호",
+    "desc": "2026-12-23 새벽에 공개된 8·9·10호 — 스무스 R&B · 청춘 인디록 · 어쿠스틱 인디.",
+    "cards": [
+     {
+      "name": "8호 《너의 목소리로 잠들어》",
+      "category": "MV 08 · 스무스 R&B",
+      "icon": "film",
+      "badge": "NEW",
+      "title": "《너의 목소리로 잠들어》 — 하루의 끝, 스무스 R&B",
+      "desc": "풀 MV 2:59 · Shorts 0:45 · 스무스 R&B · 2026-12-23 유튜브 공개",
+      "backTitle": "8호 《너의 목소리로 잠들어》 — Official MV",
+      "backBody": "스무스 R&B 8호 시그니처 뮤직비디오. 하루의 끝, 익숙한 목소리에 기대어 잠드는 밤을 담은 남성 보컬 곡입니다. Higgsfield Muse Video 2.0 20초 클립 3편과 gTTS 인트로 내레이션, faster-whisper 실측 자막으로 만들었습니다. 2026-12-23 유튜브 「라파의 채널」에 풀 MV·Shorts가 공개됐고, Instagram·Facebook·Threads에 게시했습니다.",
+      "facts": [
+       "스무스 R&B (남성 보컬)",
+       "풀 MV 2:59 · Shorts 0:45",
+       "Instagram·Facebook·Threads 게시"
+      ],
+      "links": [
+       {
+        "label": "풀 MV 보기",
+        "href": "https://youtu.be/F5Jne3yMYBw"
+       },
+       {
+        "label": "Shorts",
+        "href": "https://youtube.com/shorts/YBObctxki9o"
+       },
+       {
+        "label": "AiM 앨범",
+        "href": "https://www.aimchart.co.kr/album/3b982b67-b04a-4191-8a96-23a369eb6d92"
+       }
+      ]
+     },
+     {
+      "name": "9호 《스무 살 버스 정류장》",
+      "category": "MV 09 · 청춘 인디록",
+      "icon": "film",
+      "badge": "MV 09",
+      "title": "《스무 살 버스 정류장》 — 파란 버스를 기다리던 그 아침",
+      "desc": "풀 MV 3:01 · Shorts 0:46 · 청춘 인디록 · 2026-12-23 유튜브 공개",
+      "backTitle": "9호 《스무 살 버스 정류장》 — Official MV",
+      "backBody": "청춘 인디록 9호 시그니처 뮤직비디오. 파란 버스를 기다리던 그 아침, 아무것도 없었지만 다 가졌던 시절을 담은 남성 보컬 곡입니다. Higgsfield Muse Video 2.0 20초 클립 3편과 gTTS 인트로 내레이션, faster-whisper 실측 자막으로 만들었습니다. 2026-12-23 유튜브 「라파의 채널」에 풀 MV·Shorts가 공개됐고, Instagram·Facebook·Threads에 게시했습니다.",
+      "facts": [
+       "청춘 인디록 (남성 보컬)",
+       "풀 MV 3:01 · Shorts 0:46",
+       "Instagram·Facebook·Threads 게시"
+      ],
+      "links": [
+       {
+        "label": "풀 MV 보기",
+        "href": "https://youtu.be/-DJLCrYPsVE"
+       },
+       {
+        "label": "Shorts",
+        "href": "https://youtube.com/shorts/2Z5mDS0qSdU"
+       },
+       {
+        "label": "AiM 앨범",
+        "href": "https://www.aimchart.co.kr/album/7bacd299-b1db-47aa-92a0-0d97bfd5ba42"
+       }
+      ]
+     },
+     {
+      "name": "10호 《비 오는 골목에서》",
+      "category": "MV 10 · 어쿠스틱 인디",
+      "icon": "film",
+      "badge": "MV 10",
+      "title": "《비 오는 골목에서》 — 우산도 없이 걷던 그 골목",
+      "desc": "풀 MV 2:56 · 어쿠스틱 인디 · Shorts는 일일 업로드 한도로 미업로드",
+      "backTitle": "10호 《비 오는 골목에서》 — Official MV",
+      "backBody": "어쿠스틱 인디 10호 시그니처 뮤직비디오. 우산도 없이 걷던 그 골목에서 문득 떠오른 너를 담은 여성 보컬 곡입니다. Higgsfield Muse Video 2.0 20초 클립 3편과 gTTS 인트로 내레이션, faster-whisper 실측 자막으로 만들었습니다. 2026-12-23 유튜브 「라파의 채널」에 풀 MV가 공개됐고, Instagram·Facebook·Threads에 게시했습니다. Shorts(0:45)는 렌더를 마쳤지만 YouTube 일일 업로드 한도로 아직 미업로드입니다.",
+      "facts": [
+       "어쿠스틱 인디 (여성 보컬)",
+       "풀 MV 2:56",
+       "Shorts 0:45 · 일일 업로드 한도로 미업로드"
+      ],
+      "links": [
+       {
+        "label": "풀 MV 보기",
+        "href": "https://youtu.be/ljjLNO--bO4"
+       },
+       {
+        "label": "AiM 앨범",
+        "href": "https://www.aimchart.co.kr/album/8ee41aa6-a37d-44dd-94b4-409b609ad685"
+       }
+      ]
      }
     ]
    },
@@ -451,7 +541,7 @@ window.UNBOXING_SITE = {
       "links": [
        {
         "label": "AiM 차트",
-        "href": "https://www.aimchart.co.kr/"
+        "href": "https://www.aimchart.co.kr"
        }
       ]
      },
@@ -509,10 +599,10 @@ window.UNBOXING_SITE = {
       "title": "뮤직비디오가 사는 유튜브 채널",
       "desc": "라파의 채널 — 배너 2560×1440 · 워터마크 150×150 · 비즈니스 이메일",
       "backTitle": "유튜브 「라파의 채널」",
-      "backBody": "유튜브 채널 「라파의 채널」(@라파의채널). 배너 2560×1440·워터마크 150×150·채널 설명·비즈니스 이메일을 게시했습니다. 풀 MV 1~7호와 Shorts 티저가 이 채널에 올라가 있습니다.",
+      "backBody": "유튜브 채널 「라파의 채널」(@라파의채널). 배너 2560×1440·워터마크 150×150·채널 설명·비즈니스 이메일을 게시했습니다. 풀 MV 1~10호와 Shorts 티저(10호 Shorts는 업로드 한도로 대기)가 이 채널에 올라가 있습니다.",
       "facts": [
        "@라파의채널",
-       "MV 1~7호",
+       "MV 1~10호",
        "Shorts 티저"
       ],
       "links": [
@@ -529,7 +619,7 @@ window.UNBOXING_SITE = {
  "tracks": {
   "kicker": "DISCOGRAPHY",
   "heading": "TRACKS & RELEASE",
-  "sub": "뮤직비디오 1~7호를 세 트랙(시그니처 MV · AiM 음원 · 배달)으로 나란히 놓았습니다. 각 칸의 + 를 누르면 상세가 펼쳐집니다.",
+  "sub": "뮤직비디오 1~10호를 세 트랙(시그니처 MV · AiM 음원 · 배달)으로 나란히 놓았습니다. 각 칸의 + 를 누르면 상세가 펼쳐집니다.",
   "note": "2026-12-23 기준 · 공개된 주소만 수록",
   "timeHead": "MV",
   "moreLabel": "상세 소개",
@@ -537,7 +627,7 @@ window.UNBOXING_SITE = {
    {
     "code": "TRACK A",
     "title": "SIGNATURE MV",
-    "desc": "시그니처 뮤직비디오 1~7호 · 장르"
+    "desc": "시그니처 뮤직비디오 1~10호 · 장르"
    },
    {
     "code": "TRACK B",
@@ -547,7 +637,7 @@ window.UNBOXING_SITE = {
    {
     "code": "TRACK C",
     "title": "DELIVERY",
-    "desc": "Shorts 티저 · 4채널 SNS · 채널"
+    "desc": "Shorts 티저 · SNS 게시 · 채널"
    }
   ],
   "rows": [
@@ -676,18 +766,78 @@ window.UNBOXING_SITE = {
     "cells": [
      {
       "title": "《자정이 지나면》",
-      "by": "시티팝 · 풀 MV",
-      "about": "https://youtu.be/XPrjbCk0Rtw — 2026-12-23 업로드. 밤을 건너는 시티팝 감성의 7호 시그니처 MV."
+      "by": "네오소울 R&B · 풀 MV",
+      "about": "https://youtu.be/XPrjbCk0Rtw — 2026-12-23 업로드. 밤을 건너는 네오소울 R&B 감성의 7호 시그니처 MV."
      },
      {
       "title": "AiM Chart #07 — 자정이 지나면",
-      "by": "R&B · 새벽 감성 · 사랑",
+      "by": "네오소울 R&B · 새벽 감성 · 사랑",
       "about": "가요 20곡 07번. 앨범 https://www.aimchart.co.kr/album/7102962c-1432-4c92-b20d-fa2279138292"
      },
      {
-      "title": "Shorts 티저",
+      "title": "Shorts · 4채널 SNS",
       "by": "youtube.com/shorts/alKUndpnSho",
       "about": "Shorts https://youtube.com/shorts/alKUndpnSho — 2026-12-23 공개."
+     }
+    ]
+   },
+   {
+    "time": "MV 08",
+    "cells": [
+     {
+      "title": "《너의 목소리로 잠들어》",
+      "by": "스무스 R&B · 풀 MV 2:59",
+      "about": "https://youtu.be/F5Jne3yMYBw — Muse Video 2.0 20초 클립 3편 + gTTS 인트로 + faster-whisper 실측 자막. 2026-12-23 공개."
+     },
+     {
+      "title": "AiM Chart #08 — 너의 목소리로 잠들어",
+      "by": "R&B · 사랑 · 잠들기 전",
+      "about": "가요 20곡 08번. 앨범 https://www.aimchart.co.kr/album/3b982b67-b04a-4191-8a96-23a369eb6d92"
+     },
+     {
+      "title": "Shorts 0:45 · 3채널 SNS",
+      "by": "youtube.com/shorts/YBObctxki9o",
+      "about": "Shorts https://youtube.com/shorts/YBObctxki9o (0:45). Instagram·Facebook·Threads 게시(2026-12-22)."
+     }
+    ]
+   },
+   {
+    "time": "MV 09",
+    "cells": [
+     {
+      "title": "《스무 살 버스 정류장》",
+      "by": "청춘 인디록 · 풀 MV 3:01",
+      "about": "https://youtu.be/-DJLCrYPsVE — Muse Video 2.0 20초 클립 3편 + gTTS 인트로 + faster-whisper 실측 자막. 2026-12-23 공개."
+     },
+     {
+      "title": "AiM Chart #09 — 스무 살 버스 정류장",
+      "by": "인디 · 추억 소환 · 출퇴근길",
+      "about": "가요 20곡 09번. 앨범 https://www.aimchart.co.kr/album/7bacd299-b1db-47aa-92a0-0d97bfd5ba42"
+     },
+     {
+      "title": "Shorts 0:46 · 3채널 SNS",
+      "by": "youtube.com/shorts/2Z5mDS0qSdU",
+      "about": "Shorts https://youtube.com/shorts/2Z5mDS0qSdU (0:46). Instagram·Facebook·Threads 게시(2026-12-22)."
+     }
+    ]
+   },
+   {
+    "time": "MV 10",
+    "cells": [
+     {
+      "title": "《비 오는 골목에서》",
+      "by": "어쿠스틱 인디 · 풀 MV 2:56",
+      "about": "https://youtu.be/ljjLNO--bO4 — Muse Video 2.0 20초 클립 3편 + gTTS 인트로 + faster-whisper 실측 자막. 2026-12-23 공개."
+     },
+     {
+      "title": "AiM Chart #10 — 비 오는 골목에서",
+      "by": "인디 · 비 오는 날 · 카페·힐링",
+      "about": "가요 20곡 10번. 앨범 https://www.aimchart.co.kr/album/8ee41aa6-a37d-44dd-94b4-409b609ad685"
+     },
+     {
+      "title": "Shorts 0:45 · 일일 업로드 한도로 미업로드",
+      "by": "렌더 완료 · 업로드 대기",
+      "about": "Shorts(0:45)는 파일까지 렌더를 마쳤지만 YouTube 일일 업로드 한도로 아직 업로드하지 못했습니다. 한도 해제(24시간 경과 또는 일회성 인증) 후 공개 예정입니다."
      }
     ]
    }
@@ -696,10 +846,10 @@ window.UNBOXING_SITE = {
  "hub": {
   "tag": "DESTINATION",
   "heading": "감상 · 연결",
-  "sub": "뮤직비디오와 음원이 열리는 주소.\n유튜브 풀 MV·Shorts, AiM 차트 앨범, 4채널 SNS.",
+  "sub": "뮤직비디오와 음원이 열리는 주소.\n유튜브 풀 MV·Shorts, AiM 차트 앨범, SNS 게시.",
   "cardTitle": "DESTINATION",
   "cardSub": "받는 곳",
-  "code": "AIMV-2026-007",
+  "code": "AIMV-2026-010",
   "stamp": [
    "2026",
    "AiM CHART"
@@ -711,14 +861,14 @@ window.UNBOXING_SITE = {
   "rows": [
    {
     "label": "유튜브",
-    "value": "라파의 채널 — 풀 MV 1~7호",
+    "value": "라파의 채널 — 풀 MV 1~10호",
     "href": "https://www.youtube.com/channel/UC7vf45XEz7cowF7t4suLz4Q",
-    "sub": "@라파의채널 · Shorts 티저"
+    "sub": "@라파의채널 · Shorts 티저 1~9호"
    },
    {
     "label": "음원",
     "value": "AiM 차트 — aimchart.co.kr",
-    "href": "https://www.aimchart.co.kr/",
+    "href": "https://www.aimchart.co.kr",
     "sub": "132곡 · 1곡 1싱글"
    },
    {
@@ -728,10 +878,10 @@ window.UNBOXING_SITE = {
     "sub": "풀 MV 183초 · Shorts 40초"
    },
    {
-    "label": "7호 MV",
-    "value": "《자정이 지나면》 youtu.be/XPrjbCk0Rtw",
-    "href": "https://youtu.be/XPrjbCk0Rtw",
-    "sub": "2026-12-23 공개 · 시티팝"
+    "label": "10호 MV",
+    "value": "《비 오는 골목에서》 youtu.be/ljjLNO--bO4",
+    "href": "https://youtu.be/ljjLNO--bO4",
+    "sub": "2026-12-23 공개 · 어쿠스틱 인디"
    },
    {
     "label": "Instagram",
@@ -756,7 +906,7 @@ window.UNBOXING_SITE = {
    },
    {
     "q": "뮤직비디오는 몇 편인가요?",
-    "a": "시그니처 뮤직비디오 1~7호가 공개됐습니다 — 《안녕을 연습해》·《너의 계절이 지나가도》·《심장이 먼저 뛰어》·《새벽 세 시 드라이브》·《내 발자국이 지도다》·《박수는 내가 칠게》·《자정이 지나면》. 각 호마다 풀 MV와 Shorts 티저가 있습니다."
+    "a": "시그니처 뮤직비디오 1~10호가 공개됐습니다 — 《안녕을 연습해》·《너의 계절이 지나가도》·《심장이 먼저 뛰어》·《새벽 세 시 드라이브》·《내 발자국이 지도다》·《박수는 내가 칠게》·《자정이 지나면》·《너의 목소리로 잠들어》·《스무 살 버스 정류장》·《비 오는 골목에서》. 각 호마다 풀 MV가 있고, 10호 Shorts는 업로드 한도로 대기 중입니다."
    },
    {
     "q": "음원은 어디서 들을 수 있나요?",
@@ -768,11 +918,11 @@ window.UNBOXING_SITE = {
    },
    {
     "q": "Shorts는 어디서 볼 수 있나요?",
-    "a": "각 호의 Shorts 링크는 Tracks 표의 DELIVERY 칸과 카드 뒤편에 있습니다. 5호 Shorts는 업로드 한도 뒤 공개됐고, 7호 Shorts는 2026-12-23에 공개됐습니다."
+    "a": "각 호의 Shorts 링크는 Tracks 표의 DELIVERY 칸과 카드 뒤편에 있습니다. 5호 Shorts는 업로드 한도 뒤 공개됐고, 7호 Shorts는 2026-12-23에 공개됐습니다. 8·9호 Shorts도 2026-12-23 공개됐고, 10호 Shorts는 YouTube 일일 업로드 한도로 아직 업로드하지 못했습니다."
    },
    {
     "q": "다음 뮤직비디오는 언제 나오나요?",
-    "a": "8호 이후는 아직 정해지지 않았습니다. 새 소식은 유튜브 「라파의 채널」과 AiM 차트에서 올라갑니다."
+    "a": "10호까지 공개했고, 다음 편은 아직 정해지지 않았습니다. 새 소식은 유튜브 「라파의 채널」과 AiM 차트에서 올라갑니다."
    }
   ]
  },
